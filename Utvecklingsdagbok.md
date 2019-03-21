@@ -1,0 +1,13 @@
+# 03/21-19
+
+## Vad har jag gjort idag?
+
+Idag har jag börjat på projektplanen och planerat in de olika funktionaliteter som skall finnas på hemsidan.
+
+## Vilka problem har uppstått?
+
+Inga större problem enbart lite funderingar kring vad för typ av funktionalitet som skall finnas på hemsidan. 
+
+## Vad ska jag göra nästa gång?
+
+Nästa gång kommer jag att göra ett ER diagram och även skissa på hur hemsidan skall se ut. Eventuellt börja koda.
