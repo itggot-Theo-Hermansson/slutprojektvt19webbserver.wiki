@@ -11,3 +11,17 @@ Inga större problem enbart lite funderingar kring vad för typ av funktionalite
 ## Vad ska jag göra nästa gång?
 
 Nästa gång kommer jag att göra ett ER diagram och även skissa på hur hemsidan skall se ut. Eventuellt börja koda.
+
+# 03/21-19
+
+## Vad har jag gjort idag?
+
+Denna lektionen har jag börjat med kodningen av hemsidan och även strukturerat upp databasen. Det finns nu olika kategorier till de olika produkterna. 
+
+## Vilka problem har uppstått?
+
+Enbart små fel med databasen där den inte vara kapabel till att upptäcka en kolumn men löstes efter lite strukturering.
+
+## Vad ska jag göra nästa gång? 
+
+Vid nästa tillfälle kommer jag att färdigställa sökfunktion samt strukturera upp webbshoppen.  
