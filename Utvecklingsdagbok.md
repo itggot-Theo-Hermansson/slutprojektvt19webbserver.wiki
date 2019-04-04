@@ -25,3 +25,17 @@ Enbart små fel med databasen där den inte vara kapabel till att upptäcka en k
 ## Vad ska jag göra nästa gång? 
 
 Vid nästa tillfälle kommer jag att färdigställa sökfunktion samt strukturera upp webbshoppen.  
+
+# 04/04-19
+
+## Vad har jag gjort idag?
+
+Under dagens lektion har jag påbörjat att applicera MVC struktur. Jag fick skifta fokus från att färdigställa sökfunktion till att rengöra och strukturera arbetet för att underlätta för kommande kod.
+
+## Vilka problem har uppstått?
+
+Under lektionen har jag haft problem med att lagra username i en session som försvinner efter en lyckad log in har skett. Detta problem löstes med några slag i bordet samt byebug. 
+
+## Vad ska jag göra nästa gång?
+
+Vid nästa tillfälle skall jag skifta fokus tillbaka till webshopen och färdigställa en sökfunktion.
