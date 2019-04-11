@@ -39,3 +39,17 @@ Under lektionen har jag haft problem med att lagra username i en session som fö
 ## Vad ska jag göra nästa gång?
 
 Vid nästa tillfälle skall jag skifta fokus tillbaka till webshopen och färdigställa en sökfunktion.
+
+# 11/04-19
+
+## Vad har jag gjort idag?
+
+Under dagens lektion har jag arbetet med att både få upp ett kundhjälps system samt ytterligare admin funktioner som gör att admins kan se orderhistorik. Jag skiftade fokus från sökfunktionen till mer fokus på själva webbshoppen där jag snart har färdigställt beställnings funktionen. 
+
+## Vilka problem har uppstått?
+
+De problem som uppkom under lektionen hade att göra med vart jag skulle lagra produkt_Id för att generalisera köp funktionen. 
+
+## Vad ska jag göra nästa gång?
+
+Under nästa tillfälle kommer jag att färdigställa webbshoppen och efter det tillämpa sökfunktionen. 
