@@ -18,7 +18,8 @@ Sökfunktion
 * Login sida för företag och vanliga kunder
 * Registrerings Sida
 * Kundsupport Sida
-
+* Admin sida där kundsupport tas hand om
+* Admin sida för att se order historik
 3. Funktionalitet (med sekvensdiagram)
 
 4. Arkitektur (Beskriv filer och mappar)
