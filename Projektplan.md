@@ -15,7 +15,7 @@ Sökfunktion
 * Landing Page
 * Admin Panel
 * Webshop Indelat I olika kategorier av varor
-* Login sida
+* Login sida för företag och vanliga kunder
 * Registrerings Sida
 * Kundsupport Sida
 
