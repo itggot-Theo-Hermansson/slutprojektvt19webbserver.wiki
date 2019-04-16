@@ -12,6 +12,12 @@ Kopplade bilder till varor
 Sökfunktion
 
 2. Vyer (sidor)
+* Landing Page
+* Admin Panel
+* Webshop Indelat I olika kategorier av varor
+* Login sida
+* Registrerings Sida
+* Kundsupport Sida
 
 3. Funktionalitet (med sekvensdiagram)
 
