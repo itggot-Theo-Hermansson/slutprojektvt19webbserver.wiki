@@ -53,3 +53,19 @@ De problem som uppkom under lektionen hade att göra med vart jag skulle lagra p
 ## Vad ska jag göra nästa gång?
 
 Under nästa tillfälle kommer jag att färdigställa webbshoppen och efter det tillämpa sökfunktionen. 
+
+# 25/04-19
+
+## Vad har jag gjort idag?
+
+Under lektionen har jag arbetat med att färdigställa webbshoppen och dess grundfunktioner. Detta har jag lyckats med vilket leder till att projektet snart är färdigt. Detta genomfördes genom att fixa product Id och en generell köp funktion. Detta är pushat till github och det som återstår på sidan är små funktioner för användaren.
+
+## Vilka problem har uppstått?
+
+Under dagens lektion har jag haft problem med internal server error där jag felkonverterade listor. Detta löstes genom att ta reda på vilken datatyp det var och sedan konvertera den till en integer för att kunna uppdatera antal varor kvar i databasen.
+
+## Vad ska jag göra nästa gång?
+
+Vid nästa tillfälle ska jag färdigställa små funktioner vilket gör att sidan blir färdig. Den enda lite större funktion som skall fungera är en sökfunktion.
+
+
