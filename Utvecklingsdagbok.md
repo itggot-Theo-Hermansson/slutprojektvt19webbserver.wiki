@@ -2,7 +2,7 @@
 
 ## Vad har jag gjort idag?
 
-Idag har jag börjat på projektplanen och planerat in de olika funktionaliteter som skall finnas på hemsidan.
+Idag har jag börjat på projektplanen och planerat in de olika funktionaliteter som skall finnas på hemsidan. Jag har funderat lite över kring vad jag vill göra och har kommit fram till att jag skall göra en komplex webbshop med mycket funktioner. Det som gör sidan mer komplex är att det kommer att finnas fler många till många relationer, exempelvis olika priser beroende på vilken user_type som användaren är. Jag har även funderat kring admin funktioner som bidrar till att jag kan se exempelvis orderhistorik.
 
 ## Vilka problem har uppstått?
 
