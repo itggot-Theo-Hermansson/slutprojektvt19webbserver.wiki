@@ -6,7 +6,7 @@ Idag har jag börjat på projektplanen och planerat in de olika funktionaliteter
 
 ## Vilka problem har uppstått?
 
-Inga större problem enbart lite funderingar kring vad för typ av funktionalitet som skall finnas på hemsidan. 
+Inga större problem enbart lite funderingar kring vad för typ av funktionalitet som skall finnas på hemsidan. Jag hade även lite funderingar kring hur jag skulle göra diverse saker, jag känner även att jag vill komma igång snabbt som gör att jag oftast har lite problem till vad som skall prioriteras.
 
 ## Vad ska jag göra nästa gång?
 
