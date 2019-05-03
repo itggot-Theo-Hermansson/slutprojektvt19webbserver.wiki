@@ -23,6 +23,10 @@ Sökfunktion
 * Sida där användaren får bekräftat att ett köp är genomfört
 
 3. Funktionalitet (med sekvensdiagram)
+![](https://i.gyazo.com/73773c784513bccaf064e54654016702.png)
+
+![](https://i.gyazo.com/ceaba021a938fa8081ab81ef702f9fdd.png)
+
 
 4. Arkitektur (Beskriv filer och mappar)
 Arbetet använder sig av MVC arkitektur vilket leder till att vi har en separat fil för alla funktioner som anropas i app.rb där alla routes ligger. En Views map till diverse slim filer sedan en public map där css läggs vilket inte är känslig information för sidan. 
