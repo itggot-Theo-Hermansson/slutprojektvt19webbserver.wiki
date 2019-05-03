@@ -20,6 +20,7 @@ Sökfunktion
 * Kundsupport Sida
 * Admin sida där kundsupport tas hand om
 * Admin sida för att se order historik
+* Sida där användaren får bekräftat att ett köp är genomfört
 
 3. Funktionalitet (med sekvensdiagram)
 
