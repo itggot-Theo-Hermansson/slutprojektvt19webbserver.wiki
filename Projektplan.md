@@ -20,8 +20,10 @@ Sökfunktion
 * Kundsupport Sida
 * Admin sida där kundsupport tas hand om
 * Admin sida för att se order historik
+
 3. Funktionalitet (med sekvensdiagram)
 
 4. Arkitektur (Beskriv filer och mappar)
+Arbetet använder sig av MVC arkitektur vilket leder till att vi har en separat fil för alla funktioner som anropas i app.rb där alla routes ligger. En Views map till diverse slim filer sedan en public map där css läggs vilket inte är känslig information för sidan. 
 
 5. (Databas med ER-diagram)
