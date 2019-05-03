@@ -28,3 +28,5 @@ Sökfunktion
 Arbetet använder sig av MVC arkitektur vilket leder till att vi har en separat fil för alla funktioner som anropas i app.rb där alla routes ligger. En Views map till diverse slim filer sedan en public map där css läggs vilket inte är känslig information för sidan. 
 
 5. (Databas med ER-diagram)
+
+![](https://gyazo.com/65d558e696bcc0e77d9edbc59b145e5f)
