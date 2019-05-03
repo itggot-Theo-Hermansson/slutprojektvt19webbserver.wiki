@@ -27,6 +27,7 @@ Sökfunktion
 
 ![](https://i.gyazo.com/ceaba021a938fa8081ab81ef702f9fdd.png)
 
+Färgen tog slut i paint vilket leder till att support_tickets inte och edit profile inte är med.
 
 4. Arkitektur (Beskriv filer och mappar)
 Arbetet använder sig av MVC arkitektur vilket leder till att vi har en separat fil för alla funktioner som anropas i app.rb där alla routes ligger. En Views map till diverse slim filer sedan en public map där css läggs vilket inte är känslig information för sidan. 
