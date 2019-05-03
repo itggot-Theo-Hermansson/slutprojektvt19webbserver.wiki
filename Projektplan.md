@@ -29,4 +29,4 @@ Arbetet använder sig av MVC arkitektur vilket leder till att vi har en separat 
 
 5. (Databas med ER-diagram)
 
-![](https://gyazo.com/65d558e696bcc0e77d9edbc59b145e5f)
+![](https://i.gyazo.com/65d558e696bcc0e77d9edbc59b145e5f.png)
